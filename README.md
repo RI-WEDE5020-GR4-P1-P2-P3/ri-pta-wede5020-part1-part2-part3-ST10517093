@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Halwas African Restaurant Website
 
 ## Project Title
