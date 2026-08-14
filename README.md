@@ -65,8 +65,8 @@ Week 6: Testing and corrections
 Week 7: Finalisation and submission
 
 ## Student Information
-Student Name: ____________________
-Student Number: __________________
+Student Name: Heathem Semambo Diale____________________
+Student Number: ST10517093__________________
 Module: WED5020POE
 
 ## Part 1 Details
