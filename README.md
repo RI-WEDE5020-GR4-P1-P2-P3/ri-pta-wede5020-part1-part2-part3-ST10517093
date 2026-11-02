@@ -84,4 +84,7 @@ Organisation information is based on the project proposal supplied for this assi
 Food imagery uses externally hosted Unsplash image URLs for prototype presentation and should be replaced or documented with final approved image sources before submission if required by the lecturer.
 =======
 
+## Layout of website
+Layout screenshots of tablet, mobile, and desktop has been kept in the image folder.
+
 >>>>>>> c1721108a2e54db9290bbfd37780e7ca205c6585
